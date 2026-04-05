@@ -1,7 +1,7 @@
 -----------
 ### **MATERIALES**
 
-- 1 resistencia de 
+- 1 resistencia de 330 HOMS 
 - 1 buzzer
 - 1 arduino nano
 - cables
