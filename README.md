@@ -6,17 +6,16 @@
 - 1 arduino nano
 - cables
 - sensor ultrasonido HC-SR04
-- pulsador
-- 
+- pulsador 
 
 --------
 ### **FOTOS**
 
-![[Pasted image 20260405174656.png]]
+![[20260405174656.png]]
 
-![[Pasted image 20260405174706.png]]
+![[20260405174706.png]]
 
-![[Pasted image 20260405174716.png]]
+![[20260405174716.png]]
 
 -----------
 ### **CODIGO**
